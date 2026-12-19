@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.2.35",
+    "mandatory": false,
+    "published_at": "2026-12-19T16:51:20.415758+00:00",
+    "notes": [
+      "Cada batida enviada pelo PC guarda uma captura da tela do EasyMOB em capturas-batida, uma pasta por mês. Pelo ícone da bandeja dá para abrir a pasta, apagar os meses anteriores ou ligar a limpeza mensal automática.",
+      "Timer de almoço: depois da saída para almoço, o programa avisa 5 minutos antes de completar 1h15 e a bandeja mostra até que horas vai o almoço.",
+      "Jornada de 8h24 com 1h15 de almoço: o retorno e a saída são recalculados a partir das batidas reais de hoje, e o lembrete da próxima batida abre a janela nesse horário."
+    ]
+  },
+  {
     "version": "1.2.34",
     "mandatory": false,
     "published_at": "2026-11-27T19:09:19.121923+00:00",

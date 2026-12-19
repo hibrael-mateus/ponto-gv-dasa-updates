@@ -1,11 +1,12 @@
 {
-  "version": "1.2.34",
+  "version": "1.2.35",
   "mandatory": false,
-  "published_at": "2026-11-27T19:09:19.121923+00:00",
-  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.34/PontoGVDasa-Setup-1.2.34.exe",
-  "sha256": "76389f30b38e21300671678bae6b8aa34dfc72dc7372cfdd32096e580bd04753",
+  "published_at": "2026-12-19T16:51:20.415758+00:00",
+  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.35/PontoGVDasa-Setup-1.2.35.exe",
+  "sha256": "f79374bc6c7ac5cb73dd08b2058f8e6aeaf0aaf5f4c09911f98aed85e6d0003a",
   "notes": [
-    "Batida feita pelo celular depois de um envio incerto do PC aparece como feita por outro aparelho, e não como sucesso do PC.",
-    "Quando o serviço corporativo está fora do ar, o programa espera mais entre as tentativas e não enche o log de avisos."
+    "Cada batida enviada pelo PC guarda uma captura da tela do EasyMOB em capturas-batida, uma pasta por mês. Pelo ícone da bandeja dá para abrir a pasta, apagar os meses anteriores ou ligar a limpeza mensal automática.",
+    "Timer de almoço: depois da saída para almoço, o programa avisa 5 minutos antes de completar 1h15 e a bandeja mostra até que horas vai o almoço.",
+    "Jornada de 8h24 com 1h15 de almoço: o retorno e a saída são recalculados a partir das batidas reais de hoje, e o lembrete da próxima batida abre a janela nesse horário."
   ]
 }
