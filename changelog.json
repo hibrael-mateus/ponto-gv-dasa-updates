@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.2.36",
+    "mandatory": false,
+    "published_at": "2026-12-19T17:41:33.423608+00:00",
+    "notes": [
+      "Lembrete do retorno do almoço no horário certo quando a saída para almoço foi batida no celular: antes ele podia aparecer 30 minutos adiantado e não tocar no horário real."
+    ]
+  },
+  {
     "version": "1.2.35",
     "mandatory": false,
     "published_at": "2026-12-19T16:51:20.415758+00:00",
