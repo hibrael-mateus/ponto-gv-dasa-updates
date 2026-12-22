@@ -1,13 +1,10 @@
 {
-  "version": "1.2.37",
+  "version": "1.2.38",
   "mandatory": false,
-  "published_at": "2026-12-22T03:04:21.292190+00:00",
-  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.37/PontoGVDasa-Setup-1.2.37.exe",
-  "sha256": "410b05f6c7a7cfaf91c7aea5118c8c15033aa046ba259eecf528113dff65763c",
+  "published_at": "2026-12-22T22:17:26.906742+00:00",
+  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.38/PontoGVDasa-Setup-1.2.38.exe",
+  "sha256": "3c721ae01002f82ac45defbce2ab5bae6acc4d22a6423a221ba29e216cf012ca",
   "notes": [
-    "Tela principal nova: botão Bater ponto maior, situação do dia com a previsão da jornada e uma lista única com as marcações feitas e previstas.",
-    "Espelho, Horas adicionais e Configurações no mesmo desenho, com letras maiores. Os saldos ficam em destaque e as Configurações ganham um menu lateral.",
-    "Letras maiores na tela principal. O botão Histórico mostra a atividade recente e as pendências de ponto.",
-    "Conferência diária do EasyMOB antes da entrada, só de leitura: avisa se o login, a lista ou a página de registro tiverem problema. Nunca bate ponto."
+    "Solicitar ajuste: quando falta a saída ou o retorno do almoço, o horário sugerido agora usa 1h15 de almoço."
   ]
 }
