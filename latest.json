@@ -1,10 +1,11 @@
 {
-  "version": "1.2.38",
+  "version": "1.2.39",
   "mandatory": false,
-  "published_at": "2026-12-22T22:17:26.906742+00:00",
-  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.38/PontoGVDasa-Setup-1.2.38.exe",
-  "sha256": "3c721ae01002f82ac45defbce2ab5bae6acc4d22a6423a221ba29e216cf012ca",
+  "published_at": "2026-12-25T10:50:01.030761+00:00",
+  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.39/PontoGVDasa-Setup-1.2.39.exe",
+  "sha256": "8a478d9a8ef30972cc84e1a1f3cba5eb04dff493f8736806adcaba23187d018a",
   "notes": [
-    "Solicitar ajuste: quando falta a saída ou o retorno do almoço, o horário sugerido agora usa 1h15 de almoço."
+    "Agenda: nova parte Dias sem ponto. Nos feriados nacionais e nas férias, folgas e feriados que você cadastrar, não há lembrete nem cobrança de marcação. O botão Bater ponto continua funcionando.",
+    "Solicitar ajuste: avisa quando uma marcação real do dia ficou fora do pedido, antes de enviar."
   ]
 }
