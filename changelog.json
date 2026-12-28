@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.2.40",
+    "mandatory": false,
+    "published_at": "2026-12-28T10:41:10.239014+00:00",
+    "notes": [
+      "Portal RH fora do ar não bloqueia mais a batida: as marcações do dia são conferidas pelo EasyMOB, e a tela avisa.",
+      "O motivo e o horário ficam no histórico e no log, para justificar uma marcação que apareça em duplicidade."
+    ]
+  },
+  {
     "version": "1.2.39",
     "mandatory": false,
     "published_at": "2026-12-25T10:50:01.030761+00:00",

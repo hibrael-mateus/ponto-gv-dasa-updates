@@ -1,11 +1,11 @@
 {
-  "version": "1.2.39",
+  "version": "1.2.40",
   "mandatory": false,
-  "published_at": "2026-12-25T10:50:01.030761+00:00",
-  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.39/PontoGVDasa-Setup-1.2.39.exe",
-  "sha256": "8a478d9a8ef30972cc84e1a1f3cba5eb04dff493f8736806adcaba23187d018a",
+  "published_at": "2026-12-28T10:41:10.239014+00:00",
+  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.40/PontoGVDasa-Setup-1.2.40.exe",
+  "sha256": "cb78269368b92ac8ab6f03933fde7cf3376a4414ce3600413e73961c2051f6ec",
   "notes": [
-    "Agenda: nova parte Dias sem ponto. Nos feriados nacionais e nas férias, folgas e feriados que você cadastrar, não há lembrete nem cobrança de marcação. O botão Bater ponto continua funcionando.",
-    "Solicitar ajuste: avisa quando uma marcação real do dia ficou fora do pedido, antes de enviar."
+    "Portal RH fora do ar não bloqueia mais a batida: as marcações do dia são conferidas pelo EasyMOB, e a tela avisa.",
+    "O motivo e o horário ficam no histórico e no log, para justificar uma marcação que apareça em duplicidade."
   ]
 }
