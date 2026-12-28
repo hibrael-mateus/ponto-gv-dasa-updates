@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.2.42",
+    "mandatory": false,
+    "published_at": "2026-12-28T12:30:01.666776+00:00",
+    "notes": [
+      "Tela principal mais compacta, com letras em tamanho padrão.",
+      "Configurações, Comportamento: escolha o tamanho das letras (Padrão, Grande ou Muito grande)."
+    ]
+  },
+  {
     "version": "1.2.41",
     "mandatory": false,
     "published_at": "2026-12-28T10:48:19.903265+00:00",

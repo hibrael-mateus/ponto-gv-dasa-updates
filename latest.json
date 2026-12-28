@@ -1,11 +1,11 @@
 {
-  "version": "1.2.41",
+  "version": "1.2.42",
   "mandatory": false,
-  "published_at": "2026-12-28T10:48:19.903265+00:00",
-  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.41/PontoGVDasa-Setup-1.2.41.exe",
-  "sha256": "8d65f61ebda8e66dc0a01463da5b21714afd19788be4c641c7841083e0b0c183",
+  "published_at": "2026-12-28T12:30:01.666776+00:00",
+  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.42/PontoGVDasa-Setup-1.2.42.exe",
+  "sha256": "d7995d92b226411e0b0988d89e48503e54b6389a1f7225d764bb48dbdd992650",
   "notes": [
-    "Nova tela principal: relógio grande ao lado do botão Bater ponto, resumo do dia e linha do tempo das marcações.",
-    "A faixa de aviso só aparece quando há algo para conferir."
+    "Tela principal mais compacta, com letras em tamanho padrão.",
+    "Configurações, Comportamento: escolha o tamanho das letras (Padrão, Grande ou Muito grande)."
   ]
 }
