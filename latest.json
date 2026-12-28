@@ -1,11 +1,10 @@
 {
-  "version": "1.2.42",
+  "version": "1.2.43",
   "mandatory": false,
-  "published_at": "2026-12-28T12:30:01.666776+00:00",
-  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.42/PontoGVDasa-Setup-1.2.42.exe",
-  "sha256": "d7995d92b226411e0b0988d89e48503e54b6389a1f7225d764bb48dbdd992650",
+  "published_at": "2026-12-28T14:33:35.058840+00:00",
+  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.43/PontoGVDasa-Setup-1.2.43.exe",
+  "sha256": "bdc51784c4b9944720e66f2ef533a16950ff2d876af4efaa6dfea6582e1a70a4",
   "notes": [
-    "Tela principal mais compacta, com letras em tamanho padrão.",
-    "Configurações, Comportamento: escolha o tamanho das letras (Padrão, Grande ou Muito grande)."
+    "A tela principal volta ao tamanho anterior, com as letras no tamanho padrão."
   ]
 }
