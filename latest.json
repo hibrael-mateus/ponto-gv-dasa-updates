@@ -1,11 +1,11 @@
 {
-  "version": "1.2.40",
+  "version": "1.2.41",
   "mandatory": false,
-  "published_at": "2026-12-28T10:41:10.239014+00:00",
-  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.40/PontoGVDasa-Setup-1.2.40.exe",
-  "sha256": "cb78269368b92ac8ab6f03933fde7cf3376a4414ce3600413e73961c2051f6ec",
+  "published_at": "2026-12-28T10:48:19.903265+00:00",
+  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.41/PontoGVDasa-Setup-1.2.41.exe",
+  "sha256": "8d65f61ebda8e66dc0a01463da5b21714afd19788be4c641c7841083e0b0c183",
   "notes": [
-    "Portal RH fora do ar não bloqueia mais a batida: as marcações do dia são conferidas pelo EasyMOB, e a tela avisa.",
-    "O motivo e o horário ficam no histórico e no log, para justificar uma marcação que apareça em duplicidade."
+    "Nova tela principal: relógio grande ao lado do botão Bater ponto, resumo do dia e linha do tempo das marcações.",
+    "A faixa de aviso só aparece quando há algo para conferir."
   ]
 }

@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.2.41",
+    "mandatory": false,
+    "published_at": "2026-12-28T10:48:19.903265+00:00",
+    "notes": [
+      "Nova tela principal: relógio grande ao lado do botão Bater ponto, resumo do dia e linha do tempo das marcações.",
+      "A faixa de aviso só aparece quando há algo para conferir."
+    ]
+  },
+  {
     "version": "1.2.40",
     "mandatory": false,
     "published_at": "2026-12-28T10:41:10.239014+00:00",
