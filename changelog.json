@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.2.44",
+    "mandatory": false,
+    "published_at": "2026-12-28T18:40:02.434492+00:00",
+    "notes": [
+      "O teste seguro saiu da tela principal e fica no menu de três pontos.",
+      "O retorno do almoço antes de 1h15 só é batido depois da sua confirmação."
+    ]
+  },
+  {
     "version": "1.2.43",
     "mandatory": false,
     "published_at": "2026-12-28T14:33:35.058840+00:00",
