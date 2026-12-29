@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.2.45",
+    "mandatory": false,
+    "published_at": "2026-12-29T10:38:45.488489+00:00",
+    "notes": [
+      "O relógio da tela principal mostra os segundos."
+    ]
+  },
+  {
     "version": "1.2.44",
     "mandatory": false,
     "published_at": "2026-12-28T18:40:02.434492+00:00",

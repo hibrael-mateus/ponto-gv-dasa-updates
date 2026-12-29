@@ -1,11 +1,10 @@
 {
-  "version": "1.2.44",
+  "version": "1.2.45",
   "mandatory": false,
-  "published_at": "2026-12-28T18:40:02.434492+00:00",
-  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.44/PontoGVDasa-Setup-1.2.44.exe",
-  "sha256": "9fa070e504f9c3b9da945956968ef7f212b86e79adc484a0393bff072ae35cdc",
+  "published_at": "2026-12-29T10:38:45.488489+00:00",
+  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.45/PontoGVDasa-Setup-1.2.45.exe",
+  "sha256": "579eebdf86352d445149a3eec1e62c08f3fcf79e1db1fad74e9a40f36a66d4d7",
   "notes": [
-    "O teste seguro saiu da tela principal e fica no menu de três pontos.",
-    "O retorno do almoço antes de 1h15 só é batido depois da sua confirmação."
+    "O relógio da tela principal mostra os segundos."
   ]
 }
