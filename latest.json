@@ -1,10 +1,15 @@
 {
-  "version": "1.2.45",
+  "version": "1.2.46",
   "mandatory": false,
-  "published_at": "2026-12-29T10:38:45.488489+00:00",
-  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.45/PontoGVDasa-Setup-1.2.45.exe",
-  "sha256": "579eebdf86352d445149a3eec1e62c08f3fcf79e1db1fad74e9a40f36a66d4d7",
+  "published_at": "2027-01-01T17:22:29.125606+00:00",
+  "installer_url": "https://github.com/hibrael-mateus/ponto-gv-dasa-updates/releases/download/v1.2.46/PontoGVDasa-Setup-1.2.46.exe",
+  "sha256": "bc4e0ca93b433825387c86b7fb315cc778ea5471bd9438e3ffb8afccab0e871a",
   "notes": [
-    "O relógio da tela principal mostra os segundos."
+    "Textos mais diretos e mesma letra em todas as janelas.",
+    "Todos os botões funcionam pelo teclado, com Tab, Espaço e Enter.",
+    "Um envio interrompido não bloqueia mais o dia.",
+    "Se o Teams recusar o aviso, ele aparece no Windows.",
+    "Já solicitei o ajuste agora confere o Portal RH.",
+    "As pendências seguem a quantidade de horários da sua agenda."
   ]
 }
